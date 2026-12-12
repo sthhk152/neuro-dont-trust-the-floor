@@ -1,0 +1,9 @@
+[project]
+name = "dont-trust-the-floor-ai"
+version = "0.1.0"
+description = "Neuroevolution AI for Don't Trust The Floor"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pygame>=2.6",
+]
